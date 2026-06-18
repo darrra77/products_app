@@ -1,0 +1,44 @@
+.app {
+  padding: 24px 20px 48px;
+  text-align: center;
+}
+.app__header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.app__title {
+  margin: 0;
+  font-size: 2rem;
+}
+.app__add-btn {
+  font: inherit;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  color: var(--accent);
+  background: var(--accent-bg);
+  transition: border-color 0.2s;
+}
+.app__add-btn:hover {
+  border-color: var(--accent-border);
+}
+.app__add-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.app__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.app__list-item {
+  margin: 0;
+}
